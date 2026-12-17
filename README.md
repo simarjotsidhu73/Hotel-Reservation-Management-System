@@ -12,5 +12,6 @@ Design notes: separate guest, room-type, room, booking and payment entities redu
 `test_cases.sql` contains individually runnable negative cases. A valid 1–3 March booking was added to the live database during testing, so the live database has one more booking than a fresh import. `verification.sql` creates a test procedure; run it only once per schema, or run the existing procedure after creating the temporary test table.
 
 Video link: https://youtu.be/VDQVQ6qpBj4?is=FZUTHb0jBxlu5onm
+
 Github link: https://github.com/simarjotsidhu73/Hotel-Reservation-Management-System
 
